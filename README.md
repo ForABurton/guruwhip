@@ -1,5 +1,14 @@
 # 🧘‍♂️ guruwhip — whip out the guru for a tale
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+![Built with: Bash](https://img.shields.io/badge/built%20with-Bash-1f425f.svg)
+![UI: whiptail](https://img.shields.io/badge/UI-whiptail-blueviolet.svg)
+![Persistence: SQLite3](https://img.shields.io/badge/persistence-SQLite3-lightgrey.svg)
+![Language Model Ready](https://img.shields.io/badge/LLM-ready-brightgreen.svg)
+![Meditation Mode](https://img.shields.io/badge/mode-guru%20meditation-orange.svg)
+![Streaming Support](https://img.shields.io/badge/streaming-yes-blue.svg)
+![100% Bash Irony](https://img.shields.io/badge/irony-100%25-critical.svg)
+
 ---
 
 ## 🌶 What Is This?
